@@ -1,0 +1,19 @@
+# Docs
+
+- [Guide](/d4ario0-pki/docs.md): A tour of @d4ario0/pki, module by module: bytes, keys, certificates, keystores, trust, revocation, signatures and time-stamps.
+
+- **API reference**
+- [Asn1](/d4ario0-pki/docs/reference/Asn1.md): Describe ASN.1 values to encode with `Der.encode`.
+- [Der](/d4ario0-pki/docs/reference/Der.md): Read and write ASN.1 elements with one-byte tags.
+- [Pem](/d4ario0-pki/docs/reference/Pem.md): Read and write PEM text (RFC 7468): base64 DER between `-----BEGIN LABEL-----` and `-----END LABEL-----` lines.
+- [Key](/d4ario0-pki/docs/reference/Key.md): Read and write public and private keys: RSA, RSA-PSS, EC on P-256, P-384 and P-521, Ed25519 and X25519.
+- [Pkcs12](/d4ario0-pki/docs/reference/Pkcs12.md): Create password-protected PFX files or verify and extract their keys and certificates.
+- [Csr](/d4ario0-pki/docs/reference/Csr.md): Create, read and verify PKCS#10 certificate signing requests (RFC 2986).
+- [X509](/d4ario0-pki/docs/reference/X509.md): Read X.509 certificates in DER or PEM, verify their signatures, and create new ones.
+- [Chain](/d4ario0-pki/docs/reference/Chain.md): Build and validate a certificate path to an explicit trust anchor, without network access.
+- [Crl](/d4ario0-pki/docs/reference/Crl.md): Read complete, direct X.509 certificate revocation lists and verify status offline.
+- [Ocsp](/d4ario0-pki/docs/reference/Ocsp.md): Build unsigned OCSP requests and authenticate BasicOCSPResponse evidence offline.
+- [Cms](/d4ario0-pki/docs/reference/Cms.md): Sign and verify CMS SignedData (RFC 5652): attached and detached (`.p7s`) signatures, CAdES-BES signed attributes, and certificate bundles (`.p7b`).
+- [Tsp](/d4ario0-pki/docs/reference/Tsp.md): RFC 3161 time-stamps: build requests, read and verify responses and tokens, run a small time-stamping authority, and time-stamp CMS signatures (CAdES-T).
+- [NodeKey](/d4ario0-pki/docs/reference/NodeKey.md): `Key.readPrivate` and `Key.encryptPkcs8` with PBKDF2 and AES-CBC on `node:crypto`.
+- [NodePkcs12](/d4ario0-pki/docs/reference/NodePkcs12.md): `Pkcs12.parse`, `identity` and `create` with PBKDF2, AES-CBC and 3DES-CBC on `node:crypto`.
